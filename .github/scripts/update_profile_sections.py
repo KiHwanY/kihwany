@@ -22,6 +22,7 @@ import html
 import json
 import os
 import re
+import time
 import urllib.request
 import xml.etree.ElementTree as ET
 
@@ -49,7 +50,7 @@ def get(url, accept="application/vnd.github+json", auth=False):
     token = os.environ.get("GITHUB_TOKEN")
     if auth and token:
         req.add_header("Authorization", f"Bearer {token}")
-    with urllib.request.urlopen(req, timeout=30) as res:
+    with urllib.request.urlopen(req, timeout=60) as res:
         return res.read()
 
 
@@ -60,10 +61,15 @@ def fetch_repos():
 
 def blog_posts_by_repo():
     """RSS 글 본문에 나오는 레포 이름 -> 그 레포를 언급한 가장 오래된 글 주소."""
-    try:
-        root = ET.fromstring(get(f"{BLOG}/rss", accept="text/xml"))
-    except Exception as e:  # 블로그가 잠깐 안 돼도 나머지 갱신은 계속한다
-        print(f"RSS 읽기 실패: {e}")
+    root = None
+    for attempt in range(1, 4):  # 티스토리가 가끔 늦게 응답해서 세 번까지 다시 시도한다
+        try:
+            root = ET.fromstring(get(f"{BLOG}/rss", accept="text/xml"))
+            break
+        except Exception as e:
+            print(f"RSS 읽기 실패 ({attempt}/3): {e}")
+            time.sleep(10)
+    if root is None:  # 그래도 안 되면 README에 기억해 둔 링크로 계속한다
         return {}
     found = {}
     for item in root.iter("item"):
