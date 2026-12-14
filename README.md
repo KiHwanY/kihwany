@@ -17,7 +17,15 @@ Spring 기반 백엔드로 시작해 Kubernetes 인프라를 거쳐, 지금은 *
 - ✍️ 배운 건 블로그와 [TIL](https://github.com/KiHwanY/TIL)에 기록합니다
 
 ## 🛠 Tech Stack
-[![Skills](https://skillicons.dev/icons?i=java,spring,python,postgres,docker,kubernetes,go,aws&theme=dark)](https://skillicons.dev)
+**AI Agent**<br>
+<img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white"/>
+<img src="https://img.shields.io/badge/Codex-412991?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/RAG_·_pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+
+**Language · Infra**<br>
+[![Skills](https://skillicons.dev/icons?i=python,java,spring,postgres,kubernetes,grafana&theme=dark)](https://skillicons.dev)
 
 ## 🚀 Featured Projects
 | Project | 설명 | Stack |
