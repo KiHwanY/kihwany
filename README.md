@@ -40,7 +40,7 @@ Spring 기반 백엔드로 시작해 Kubernetes 인프라를 거쳐, 지금은 *
 | --- | --- | --- | --- |
 | [blog-reviewer](https://github.com/KiHwanY/blog-reviewer) | RAG, LangChain, LangGraph로 만든 다중 페르소나 블로그 글 리뷰어 | Python | 2026-10-14 |
 | [daejeon-blog-agent](https://github.com/KiHwanY/daejeon-blog-agent) | Claude 기반 리서치·블로그 자동 생성 AI 에이전트 (대전 지역 특화, pgvector 의미 중복 검사 포함) | Python | 2026-09-09 |
-| [cloud-native-infra-workloads](https://github.com/KiHwanY/cloud-native-infra-workloads) | - | Python | 2026-09-07 |
+| [cloud-native-infra-workloads](https://github.com/KiHwanY/cloud-native-infra-workloads) | cloud-native-infra 위에서 동작하는 데이터 워크로드: Airflow DAG(Spark S3 배치·최적화, Ceph 장애 수집, Kafka API 점검)와 Spark Streaming 컨슈머 | Python | 2026-09-07 |
 | [cloud-native-infra](https://github.com/KiHwanY/cloud-native-infra) | Kubernetes 기반의 클라우드 네이티브 인프라 구축 및 배포 환경을 구성한 프로젝트입니다. | Go Template | 2026-09-06 |
 | [Go_Walk_Project](https://github.com/KiHwanY/Go_Walk_Project) | Spring Boot 3.x 버전 Spring Security 기반 여행 게시판 | JavaScript | 2026-06-19 |
 <!-- RECENT-REPOS:END -->
