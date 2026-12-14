@@ -66,9 +66,9 @@ Spring 기반 백엔드로 시작해 Kubernetes 인프라를 거쳐, 지금은 *
 
 ## 📝 Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [[Vibe Coding] 서버 없이 청첩장 모임 초대장 만들기 &lpar;feat. Claude Code + 구글 시트&rpar;](https://drg2524.tistory.com/264)
 - [[AI Agent] Claude Code로 역할 기반 멀티 에이전트 만들기 &lpar;feat. 페르소나&amp;middot;룰 설계&rpar;](https://drg2524.tistory.com/263)
 - [[Vibe Coding] LangGraph 멀티 에이전트로 블로그 글 리뷰어 구축기 &lpar;feat. RAG + pgvector&rpar;](https://drg2524.tistory.com/262)
 - [『무례한 사람에게 웃으며 대처하는 법』 리뷰 | 데킬라 한 잔과 바꾼, 나의 경계선에 대하여](https://drg2524.tistory.com/261)
 - [[Vibe Coding] Claude Code와 Codex로 2일 만에 모바일 청첩장 만들기](https://drg2524.tistory.com/260)
-- [[Vibe Coding] 지역 블로그 AI 에이전트 구축기 &lpar;feat. Claude + pgvector&rpar;](https://drg2524.tistory.com/259)
 <!-- BLOG-POST-LIST:END -->
