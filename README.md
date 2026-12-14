@@ -13,7 +13,7 @@ Spring 기반 백엔드로 시작해서, 지금은 **LLM 에이전트**와 **Kub
 대전에서 일하고 있어요 @JiranSoft.
 
 - 🤖 요즘 관심사: Claude·LangGraph 기반 에이전트, RAG, pgvector
-- ☸️ 공부 중: 클라우드 네이티브 인프라 (K8s, Helm)
+- 🧠 공부 중: AI Agent
 - ✍️ 배운 건 블로그와 [TIL](https://github.com/KiHwanY/TIL)에 기록합니다
 
 ## 🛠 Tech Stack
