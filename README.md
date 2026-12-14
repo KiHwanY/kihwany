@@ -28,10 +28,10 @@ Spring 기반 백엔드로 시작해 Kubernetes 인프라를 거쳐, 지금은 *
 [![Skills](https://skillicons.dev/icons?i=python,java,spring,postgres,kubernetes,grafana&theme=dark)](https://skillicons.dev)
 
 ## 🚀 Featured Projects
-| Project | 설명 | Stack |
-| --- | --- | --- |
-| [daejeon-blog-agent](https://github.com/KiHwanY/daejeon-blog-agent) | Claude 기반 리서치·블로그 자동 생성 에이전트, pgvector 의미 중복 검사 | Python · Claude · pgvector |
-| [blog-reviewer](https://github.com/KiHwanY/blog-reviewer) | 다중 페르소나 블로그 글 리뷰어 | LangChain · LangGraph · RAG |
+| Project | 설명 | Stack | 구축기 |
+| --- | --- | --- | --- |
+| [daejeon-blog-agent](https://github.com/KiHwanY/daejeon-blog-agent) | Claude 기반 리서치·블로그 자동 생성 에이전트, pgvector 의미 중복 검사 | Python · Claude · pgvector | [📝 블로그](https://drg2524.tistory.com/259) |
+| [blog-reviewer](https://github.com/KiHwanY/blog-reviewer) | 다중 페르소나 블로그 글 리뷰어 | LangChain · LangGraph · RAG | [📝 블로그](https://drg2524.tistory.com/262) |
 
 ## 🕒 Recently Updated
 <!-- RECENT-REPOS:START -->
