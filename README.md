@@ -42,6 +42,12 @@ Spring 기반 백엔드로 시작해 Kubernetes 인프라를 거쳐, 지금은 *
     <td nowrap>LangChain · LangGraph · RAG</td>
     <td nowrap><a href="https://drg2524.tistory.com/262">📝 블로그</a></td>
   </tr>
+  <tr>
+    <td nowrap><a href="https://github.com/KiHwanY/invite_app">invite_app</a></td>
+    <td>카톡으로 보내는 청첩장 모임 초대장 겸 참석 응답 페이지, 카카오 로그인·주최자 관리 화면</td>
+    <td nowrap>HTML · Apps Script · Kakao API</td>
+    <td nowrap>-</td>
+  </tr>
 </table>
 
 ## 🕒 Recently Updated
