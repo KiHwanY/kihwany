@@ -9,11 +9,11 @@
 </div>
 
 ## 👋 Hi, I'm KiHwan
-Spring 기반 백엔드로 시작해서, 지금은 **LLM 에이전트**와 **Kubernetes 기반 인프라**를 만들고 있습니다.
+Spring 기반 백엔드로 시작해 Kubernetes 인프라를 거쳐, 지금은 **Claude Code·LangGraph로 AI 에이전트**를 만들고 있습니다.
 대전에서 일하고 있어요 @JiranSoft.
 
-- 🤖 요즘 관심사: Claude·LangGraph 기반 에이전트, RAG, pgvector
-- 🧠 공부 중: AI Agent
+- 🤖 요즘 관심사: 멀티 에이전트 설계 (페르소나·룰), Vibe Coding (Claude Code, Codex)
+- 🧠 공부 중: AI Agent (LangGraph, RAG, pgvector)
 - ✍️ 배운 건 블로그와 [TIL](https://github.com/KiHwanY/TIL)에 기록합니다
 
 ## 🛠 Tech Stack
