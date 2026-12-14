@@ -13,3 +13,4 @@ jobs:
         with:
           feed_list: "https://drg2524.tistory.com/rss"
           max_post_count: 5
+          accept_header: "text/xml"
