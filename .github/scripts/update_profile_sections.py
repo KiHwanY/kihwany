@@ -2,7 +2,7 @@
 
 FEATURED (대표 프로젝트)
 - 토픽에 `featured` 가 달린 공개 레포만 넣는다. 떼면 빠진다.
-- 설명: 레포 About 설명. Stack: 토픽 중 STACK_NAMES 에 있는 것(없으면 레포 언어).
+- 설명: 레포 About 설명을 short_desc() 로 줄인 것. Stack: 토픽 중 STACK_NAMES 에 있는 것(없으면 레포 언어).
 - 구축기 링크는 다음 순서로 정한다.
   1. 레포 About의 Website 칸이 블로그 주소면 그 주소
   2. 블로그 RSS 글 본문에 그 레포 링크(github.com/KiHwanY/<레포>)가 있으면 그 글
@@ -96,6 +96,17 @@ def link(url, label):
     return f'<a href="{html.escape(url)}">{html.escape(label)}</a>'
 
 
+def short_desc(desc):
+    """Featured 표용 짧은 설명. 레포 About 설명은 그대로 두고 표에서만 줄인다.
+    - 괄호 안 부연 설명을 뺀다: "… 에이전트 (대전 지역 특화, …)" -> "… 에이전트"
+    - Stack 열과 겹치는 앞쪽 기술 이름을 뺀다: "RAG, LangChain, LangGraph로 만든 리뷰어" -> "리뷰어",
+      "Claude 기반 리서치 에이전트" -> "리서치 에이전트"
+    """
+    desc = re.sub(r"\s*\([^)]*\)", "", desc).strip()
+    desc = re.sub(r"^[A-Za-z0-9 .,+·/-]+(?:로 만든|으로 만든|기반의?)\s+", "", desc).strip()
+    return desc or "-"
+
+
 def render_featured(repos, old):
     old_order = [n.lower() for n in re.findall(rf'github\.com/{USER}/([^"]+)"', old)]
     old_blog = {
@@ -116,7 +127,7 @@ def render_featured(repos, old):
         rows += [
             "  <tr>",
             f'    <td nowrap>{link(r["html_url"], r["name"])}</td>',
-            f'    <td>{html.escape((r.get("description") or "-").strip())}</td>',
+            f'    <td>{html.escape(short_desc(r.get("description") or ""))}</td>',
             f'    <td nowrap>{" · ".join(stack)}</td>',
             f'    <td nowrap>{link(blog, "📝 블로그") if blog else "-"}</td>',
             "  </tr>",

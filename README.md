@@ -33,19 +33,19 @@ Spring 기반 백엔드로 시작해 Kubernetes 인프라를 거쳐, 지금은 *
   <tr><th>Project</th><th>설명</th><th>Stack</th><th>구축기</th></tr>
   <tr>
     <td nowrap><a href="https://github.com/KiHwanY/daejeon-blog-agent">daejeon-blog-agent</a></td>
-    <td>Claude 기반 리서치·블로그 자동 생성 AI 에이전트 (대전 지역 특화, pgvector 의미 중복 검사 포함)</td>
+    <td>리서치·블로그 자동 생성 AI 에이전트</td>
     <td nowrap>Python · Claude · pgvector</td>
     <td nowrap><a href="https://drg2524.tistory.com/259">📝 블로그</a></td>
   </tr>
   <tr>
     <td nowrap><a href="https://github.com/KiHwanY/blog-reviewer">blog-reviewer</a></td>
-    <td>RAG, LangChain, LangGraph로 만든 다중 페르소나 블로그 글 리뷰어</td>
+    <td>다중 페르소나 블로그 글 리뷰어</td>
     <td nowrap>Python · LangChain · LangGraph · RAG · pgvector</td>
     <td nowrap><a href="https://drg2524.tistory.com/262">📝 블로그</a></td>
   </tr>
   <tr>
     <td nowrap><a href="https://github.com/KiHwanY/invite_app">invite_app</a></td>
-    <td>카톡으로 보내는 청첩장 모임 초대장 겸 참석 응답 페이지 (HTML + Google Apps Script)</td>
+    <td>카톡으로 보내는 청첩장 모임 초대장 겸 참석 응답 페이지</td>
     <td nowrap>HTML · Apps Script · Kakao API</td>
     <td nowrap>-</td>
   </tr>
