@@ -1,6 +1,6 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=timeauto&height=180&section=header&text=KiHwan%20Yun&fontSize=70&fontAlignY=35&desc=Backend%20%C2%B7%20AI%20Agent%20%C2%B7%20Cloud%20Native&descSize=20&descAlignY=58)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=180&section=header&text=KiHwan%20Yun&fontColor=FFFFFF&fontSize=70&fontAlignY=35&desc=Backend%20%C2%B7%20AI%20Agent%20%C2%B7%20Cloud%20Native&descSize=20&descAlignY=58)
 
 <a href="https://drg2524.tistory.com/"><img src="https://img.shields.io/badge/Blog-Tistory-000?style=flat-square&logo=tistory"/></a>
 <a href="https://mighty-girdle-b39.notion.site/1c7c31b3c54c40c38f77567f51f55bee"><img src="https://img.shields.io/badge/Portfolio-Notion-000?style=flat-square&logo=notion"/></a>
