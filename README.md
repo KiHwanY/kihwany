@@ -28,20 +28,32 @@ Spring 기반 백엔드로 시작해 Kubernetes 인프라를 거쳐, 지금은 *
 [![Skills](https://skillicons.dev/icons?i=python,java,spring,postgres,kubernetes,grafana&theme=dark)](https://skillicons.dev)
 
 ## 🚀 Featured Projects
-| Project | 설명 | Stack | 구축기 |
-| --- | --- | --- | --- |
-| [daejeon-blog-agent](https://github.com/KiHwanY/daejeon-blog-agent) | Claude 기반 리서치·블로그 자동 생성 에이전트, pgvector 의미 중복 검사 | Python · Claude · pgvector | [📝 블로그](https://drg2524.tistory.com/259) |
-| [blog-reviewer](https://github.com/KiHwanY/blog-reviewer) | 다중 페르소나 블로그 글 리뷰어 | LangChain · LangGraph · RAG | [📝 블로그](https://drg2524.tistory.com/262) |
+<table>
+  <tr><th>Project</th><th>설명</th><th>Stack</th><th>구축기</th></tr>
+  <tr>
+    <td nowrap><a href="https://github.com/KiHwanY/daejeon-blog-agent">daejeon-blog-agent</a></td>
+    <td>Claude 기반 리서치·블로그 자동 생성 에이전트, pgvector 의미 중복 검사</td>
+    <td nowrap>Python · Claude · pgvector</td>
+    <td nowrap><a href="https://drg2524.tistory.com/259">📝 블로그</a></td>
+  </tr>
+  <tr>
+    <td nowrap><a href="https://github.com/KiHwanY/blog-reviewer">blog-reviewer</a></td>
+    <td>다중 페르소나 블로그 글 리뷰어</td>
+    <td nowrap>LangChain · LangGraph · RAG</td>
+    <td nowrap><a href="https://drg2524.tistory.com/262">📝 블로그</a></td>
+  </tr>
+</table>
 
 ## 🕒 Recently Updated
 <!-- RECENT-REPOS:START -->
-| Repository | 설명 | Language | Last push |
-| --- | --- | --- | --- |
-| [blog-reviewer](https://github.com/KiHwanY/blog-reviewer) | RAG, LangChain, LangGraph로 만든 다중 페르소나 블로그 글 리뷰어 | Python | 2026-10-14 |
-| [daejeon-blog-agent](https://github.com/KiHwanY/daejeon-blog-agent) | Claude 기반 리서치·블로그 자동 생성 AI 에이전트 (대전 지역 특화, pgvector 의미 중복 검사 포함) | Python | 2026-09-09 |
-| [Go_Walk_Project](https://github.com/KiHwanY/Go_Walk_Project) | Spring Boot 3.x 버전 Spring Security 기반 여행 게시판 | JavaScript | 2026-06-19 |
-| [Look-At-Hwan](https://github.com/KiHwanY/Look-At-Hwan) | 주니어 개발자의 토이 프로젝트 | Java | 2024-06-29 |
-| [security1](https://github.com/KiHwanY/security1) | Spring Boot 기반 Security - OAuth2.0 | Java | 2024-03-11 |
+<table>
+  <tr><th>Repository</th><th>설명</th><th>Language</th><th>Last push</th></tr>
+  <tr><td nowrap><a href="https://github.com/KiHwanY/blog-reviewer">blog-reviewer</a></td><td>RAG, LangChain, LangGraph로 만든 다중 페르소나 블로그 글 리뷰어</td><td nowrap>Python</td><td nowrap>2026-10-14</td></tr>
+  <tr><td nowrap><a href="https://github.com/KiHwanY/daejeon-blog-agent">daejeon-blog-agent</a></td><td>Claude 기반 리서치·블로그 자동 생성 AI 에이전트 (대전 지역 특화, pgvector 의미 중복 검사 포함)</td><td nowrap>Python</td><td nowrap>2026-09-09</td></tr>
+  <tr><td nowrap><a href="https://github.com/KiHwanY/Go_Walk_Project">Go_Walk_Project</a></td><td>Spring Boot 3.x 버전 Spring Security 기반 여행 게시판</td><td nowrap>JavaScript</td><td nowrap>2026-06-19</td></tr>
+  <tr><td nowrap><a href="https://github.com/KiHwanY/Look-At-Hwan">Look-At-Hwan</a></td><td>주니어 개발자의 토이 프로젝트</td><td nowrap>Java</td><td nowrap>2024-06-29</td></tr>
+  <tr><td nowrap><a href="https://github.com/KiHwanY/security1">security1</a></td><td>Spring Boot 기반 Security - OAuth2.0</td><td nowrap>Java</td><td nowrap>2024-03-11</td></tr>
+</table>
 <!-- RECENT-REPOS:END -->
 
 ## 📝 Latest Blog Posts

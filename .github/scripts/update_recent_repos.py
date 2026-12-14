@@ -6,6 +6,7 @@
 - EXCLUDE_NAMES 에 적힌 레포
 - 토픽에 `profile-hide` 가 붙은 레포 (앞으로 숨기고 싶은 레포는 이 토픽만 달면 된다)
 """
+import html
 import json
 import os
 import re
@@ -44,12 +45,19 @@ def visible(repo):
 
 
 def render(repos):
-    rows = ["| Repository | 설명 | Language | Last push |", "| --- | --- | --- | --- |"]
+    # 마크다운 표는 좁은 열에서 날짜·레포 이름이 중간에 끊겨서 HTML 표 + nowrap 을 쓴다.
+    rows = ["<table>", "  <tr><th>Repository</th><th>설명</th><th>Language</th><th>Last push</th></tr>"]
     for r in repos:
-        desc = (r.get("description") or "-").strip().replace("|", "\\|")
+        desc = html.escape((r.get("description") or "-").strip())
         rows.append(
-            f"| [{r['name']}]({r['html_url']}) | {desc} | {r.get('language') or '-'} | {r['pushed_at'][:10]} |"
+            "  <tr>"
+            f'<td nowrap><a href="{r["html_url"]}">{html.escape(r["name"])}</a></td>'
+            f"<td>{desc}</td>"
+            f'<td nowrap>{html.escape(r.get("language") or "-")}</td>'
+            f'<td nowrap>{r["pushed_at"][:10]}</td>'
+            "</tr>"
         )
+    rows.append("</table>")
     return "\n".join(rows)
 
 
