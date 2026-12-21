@@ -56,11 +56,11 @@ Spring 기반 백엔드로 시작해 Kubernetes 인프라를 거쳐, 지금은 *
 <!-- RECENT-REPOS:START -->
 <table>
   <tr><th>Repository</th><th>설명</th><th>Language</th><th>Last push</th></tr>
+  <tr><td nowrap><a href="https://github.com/KiHwanY/jarvis-starter">jarvis-starter</a></td><td>-</td><td nowrap>TypeScript</td><td nowrap>2026-12-21</td></tr>
   <tr><td nowrap><a href="https://github.com/KiHwanY/invite_app">invite_app</a></td><td>카톡으로 보내는 청첩장 모임 초대장 겸 참석 응답 페이지 (HTML + Google Apps Script)</td><td nowrap>HTML</td><td nowrap>2026-12-16</td></tr>
   <tr><td nowrap><a href="https://github.com/KiHwanY/blog-reviewer">blog-reviewer</a></td><td>RAG, LangChain, LangGraph로 만든 다중 페르소나 블로그 글 리뷰어</td><td nowrap>Python</td><td nowrap>2026-10-14</td></tr>
   <tr><td nowrap><a href="https://github.com/KiHwanY/daejeon-blog-agent">daejeon-blog-agent</a></td><td>Claude 기반 리서치·블로그 자동 생성 AI 에이전트 (대전 지역 특화, pgvector 의미 중복 검사 포함)</td><td nowrap>Python</td><td nowrap>2026-09-09</td></tr>
   <tr><td nowrap><a href="https://github.com/KiHwanY/Go_Walk_Project">Go_Walk_Project</a></td><td>Spring Boot 3.x 버전 Spring Security 기반 여행 게시판</td><td nowrap>JavaScript</td><td nowrap>2026-06-19</td></tr>
-  <tr><td nowrap><a href="https://github.com/KiHwanY/Look-At-Hwan">Look-At-Hwan</a></td><td>주니어 개발자의 토이 프로젝트</td><td nowrap>Java</td><td nowrap>2024-06-29</td></tr>
 </table>
 <!-- RECENT-REPOS:END -->
 
