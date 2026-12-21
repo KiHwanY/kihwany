@@ -38,7 +38,7 @@ FEATURED_TOPIC = "featured"
 
 STACK_NAMES = {
     "python": "Python", "java": "Java", "javascript": "JavaScript", "typescript": "TypeScript",
-    "html": "HTML", "spring-boot": "Spring Boot", "spring": "Spring",
+    "html": "HTML", "nextjs": "Next.js", "spring-boot": "Spring Boot", "spring": "Spring",
     "claude": "Claude", "langchain": "LangChain", "langgraph": "LangGraph", "rag": "RAG",
     "pgvector": "pgvector", "postgresql": "PostgreSQL", "kubernetes": "Kubernetes",
     "google-apps-script": "Apps Script", "kakao-api": "Kakao API",
