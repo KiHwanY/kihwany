@@ -55,6 +55,24 @@ Spring 기반 백엔드로 시작해 Kubernetes 인프라를 거쳐, 지금은 *
     <td nowrap>TypeScript · Next.js · Claude · PostgreSQL</td>
     <td nowrap><a href="https://drg2524.tistory.com/266">📝 블로그</a></td>
   </tr>
+  <tr>
+    <td nowrap><a href="https://github.com/KiHwanY/pulse">pulse</a></td>
+    <td>단일 Go 바이너리로 실행하는 경량 셀프호스팅 서버·Docker 모니터링</td>
+    <td nowrap>Go · HTMX · Docker</td>
+    <td nowrap>-</td>
+  </tr>
+  <tr>
+    <td nowrap><a href="https://github.com/KiHwanY/Nest-app">Nest-app</a></td>
+    <td>오프라인에서도 동작하는 가족·룸메이트용 공유 가계부 &amp; 장보기 앱</td>
+    <td nowrap>Flutter · Dart · SQLite</td>
+    <td nowrap>-</td>
+  </tr>
+  <tr>
+    <td nowrap><a href="https://github.com/KiHwanY/lens-data">lens-data</a></td>
+    <td>흩어진 개인 데이터를 모아 매주 리포트로 만드는 로컬 데이터 파이프라인</td>
+    <td nowrap>Python · Polars · DuckDB · dbt</td>
+    <td nowrap>-</td>
+  </tr>
 </table>
 <!-- FEATURED:END -->
 
