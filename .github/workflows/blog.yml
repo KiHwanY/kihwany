@@ -14,3 +14,5 @@ jobs:
           feed_list: "https://drg2524.tistory.com/rss"
           max_post_count: 5
           accept_header: "text/xml"
+          # 티스토리 RSS가 제목의 가운뎃점을 이중 인코딩해서 "&middot;"가 글자로 보이는 것을 막는다
+          item_exec: "post.title = post.title.replace(/&(amp;)*middot;/g, '·');"
