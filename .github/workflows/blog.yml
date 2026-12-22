@@ -9,7 +9,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # 블로그에 연결이 안 되면 실패로 끝내지 않고 다음 실행으로 넘긴다
+      - name: Check blog connection
+        id: blog
+        run: |
+          for attempt in 1 2 3; do
+            if curl -sS -o /dev/null --max-time 60 -H "Accept: text/xml" https://drg2524.tistory.com/rss; then
+              echo "ok=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "::warning::블로그에 연결하지 못해 이번 실행은 건너뜁니다. 다음 실행 때 다시 시도합니다."
       - uses: gautamkrishnar/blog-post-workflow@v1
+        if: steps.blog.outputs.ok == 'true'
         with:
           feed_list: "https://drg2524.tistory.com/rss"
           max_post_count: 5
