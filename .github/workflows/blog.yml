@@ -1,6 +1,6 @@
 name: Latest blog posts
 on:
-  schedule: [{ cron: "0 0 * * *" }]
+  schedule: [{ cron: "17 */6 * * *" }] # 6시간마다 (KST 03:17, 09:17, 15:17, 21:17)
   workflow_dispatch:
 permissions:
   contents: write
