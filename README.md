@@ -81,9 +81,9 @@ Spring 기반 백엔드로 시작해 Kubernetes 인프라를 거쳐, 지금은 *
 <table>
   <tr><th>Repository</th><th>설명</th><th>Language</th><th>Last push</th></tr>
   <tr><td nowrap><a href="https://github.com/KiHwanY/jarvis-starter">jarvis-starter</a></td><td>말로 요청하면 일정·메모·검색까지 처리하는 개인 음성 AI 비서</td><td nowrap>TypeScript</td><td nowrap>2026-12-22</td></tr>
-  <tr><td nowrap><a href="https://github.com/KiHwanY/lens-data">lens-data</a></td><td>흩어진 개인 데이터(지출·운동·독서·날씨)를 모아 매주 리포트로 만드는 로컬 데이터 파이프라인</td><td nowrap>Python</td><td nowrap>2026-12-22</td></tr>
-  <tr><td nowrap><a href="https://github.com/KiHwanY/pulse">pulse</a></td><td>단일 Go 바이너리로 실행하는 경량 셀프호스팅 서버·Docker 모니터링. 실시간 대시보드와 텔레그램 알림 제공.</td><td nowrap>Go</td><td nowrap>2026-12-22</td></tr>
   <tr><td nowrap><a href="https://github.com/KiHwanY/Nest-app">Nest-app</a></td><td>오프라인에서도 동작하는 가족·룸메이트용 공유 가계부 &amp; 장보기 앱 (Flutter, local-first)</td><td nowrap>Dart</td><td nowrap>2026-12-22</td></tr>
+  <tr><td nowrap><a href="https://github.com/KiHwanY/pulse">pulse</a></td><td>단일 Go 바이너리로 실행하는 경량 셀프호스팅 서버·Docker 모니터링. 실시간 대시보드와 텔레그램 알림 제공.</td><td nowrap>Go</td><td nowrap>2026-12-22</td></tr>
+  <tr><td nowrap><a href="https://github.com/KiHwanY/lens-data">lens-data</a></td><td>흩어진 개인 데이터(지출·운동·독서·날씨)를 모아 매주 리포트로 만드는 로컬 데이터 파이프라인</td><td nowrap>Python</td><td nowrap>2026-12-22</td></tr>
   <tr><td nowrap><a href="https://github.com/KiHwanY/invite_app">invite_app</a></td><td>카톡으로 보내는 청첩장 모임 초대장 겸 참석 응답 페이지 (HTML + Google Apps Script)</td><td nowrap>HTML</td><td nowrap>2026-12-16</td></tr>
 </table>
 <!-- RECENT-REPOS:END -->
