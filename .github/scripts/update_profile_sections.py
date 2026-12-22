@@ -42,6 +42,8 @@ STACK_NAMES = {
     "claude": "Claude", "langchain": "LangChain", "langgraph": "LangGraph", "rag": "RAG",
     "pgvector": "pgvector", "postgresql": "PostgreSQL", "kubernetes": "Kubernetes",
     "google-apps-script": "Apps Script", "kakao-api": "Kakao API",
+    "go": "Go", "htmx": "HTMX", "docker": "Docker", "flutter": "Flutter", "dart": "Dart", "sqlite": "SQLite",
+    "polars": "Polars", "duckdb": "DuckDB", "dbt": "dbt",
 }
 
 
@@ -101,18 +103,21 @@ def short_desc(desc):
     - 괄호 안 부연 설명을 뺀다: "… 에이전트 (대전 지역 특화, …)" -> "… 에이전트"
     - Stack 열과 겹치는 앞쪽 기술 이름을 뺀다: "RAG, LangChain, LangGraph로 만든 리뷰어" -> "리뷰어",
       "Claude 기반 리서치 에이전트" -> "리서치 에이전트"
+    - 여러 문장이면 첫 문장만 쓴다
     """
     desc = re.sub(r"\s*\([^)]*\)", "", desc).strip()
     desc = re.sub(r"^[A-Za-z0-9 .,+·/-]+(?:로 만든|으로 만든|기반의?)\s+", "", desc).strip()
+    desc = re.split(r"\.\s+", desc)[0].rstrip(".")
     return desc or "-"
 
 
 def render_featured(repos, old):
     old_order = [n.lower() for n in re.findall(rf'github\.com/{USER}/([^"]+)"', old)]
-    old_blog = {
-        m.group(1).lower(): m.group(2)
-        for m in re.finditer(rf'github\.com/{USER}/([^"]+)".*?<a href="({re.escape(BLOG)}/[^"]+)"', old, re.S)
-    }
+    old_blog = {}
+    for row in old.split("</tr>"):  # 행마다 따로 본다. 구축기가 `-`인 레포가 아래 행의 링크를 가져가지 않게 한다
+        m = re.search(rf'github\.com/{USER}/([^"]+)".*?<a href="({re.escape(BLOG)}/[^"]+)"', row, re.S)
+        if m:
+            old_blog[m.group(1).lower()] = m.group(2)
     posts = blog_posts_by_repo()
     picked = [r for r in repos if FEATURED_TOPIC in r.get("topics", [])]
     picked.sort(key=lambda r: old_order.index(r["name"].lower()) if r["name"].lower() in old_order else len(old_order))
